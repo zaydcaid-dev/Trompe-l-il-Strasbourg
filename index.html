@@ -10,6 +10,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <style>
+    .hero-image{display:none!important}
+    .hero-visual{min-height:0!important;height:auto!important;aspect-ratio:auto!important;display:flex!important;flex-direction:column;align-items:flex-start;gap:16px}
+    .round-stamp,.hero-caption{position:static!important;transform:none!important}
+  </style>
 </head>
 <body>
   <header class="topbar">
@@ -38,9 +43,6 @@
         <div class="hero-note"><span class="note-line"></span><span>Petites créations, grand plaisir.</span></div>
       </div>
       <div class="hero-visual">
-        <div class="hero-image">
-          <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=1200&q=85" alt="Dessert gourmand présenté avec soin" onerror="this.src='https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=1200&q=85'">
-        </div>
         <div class="round-stamp"><span>UN DESSERT</span><strong>UNIQUE</strong><span>À CHAQUE FOIS</span></div>
         <div class="hero-caption">L’illusion est visuelle.<br>Le plaisir, lui, est bien réel.</div>
       </div>
@@ -73,7 +75,7 @@
         </article>
         <article class="product">
           <div class="product-photo mango"><span class="fruit-shape">✳</span></div>
-          <div class="product-info"><div><h3> mangue</h3><p>Une touche fruitée et exotique.</p></div><div class="price">6€</div></div>
+          <div class="product-info"><div><h3>Mangue</h3><p>Une touche fruitée et exotique.</p></div><div class="price">6€</div></div>
         </article>
         <article class="product">
           <div class="product-photo berry"><span class="fruit-shape">✳</span></div>
@@ -113,7 +115,6 @@
         <h2>Une envie de<br><em>surprise ?</em></h2>
         <p>Les commandes se font par message privé. Retrait sur rendez-vous à Strasbourg.</p>
         <a class="button button-light" href="https://www.instagram.com/" target="_blank" rel="noopener">Nous écrire sur Instagram <span>↗</span></a>
-        <small>Remplace le lien Instagram par celui de ton compte avant la mise en ligne.</small>
       </div>
       <div class="order-decoration">67</div>
     </section>
